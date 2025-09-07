@@ -1,0 +1,6 @@
+// .prettierignore (루트)
+node_modules
+.next
+dist
+build
+*.log

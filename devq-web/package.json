@@ -1,5 +1,5 @@
 {
-  "name": "web",
+  "name": "@devqueue/devq-web",
   "version": "0.1.0",
   "private": true,
   "scripts": {

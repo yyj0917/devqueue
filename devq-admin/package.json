@@ -1,5 +1,5 @@
 {
-  "name": "@devqueue/devq-admin",
+  "name": "devq-admin",
   "private": true,
   "version": "0.0.0",
   "type": "module",

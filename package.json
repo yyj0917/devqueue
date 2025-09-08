@@ -4,18 +4,18 @@
   "description": "",
   "main": "index.js",
   "workspaces": [
-    "web",
-    "admin"
+    "devq-web",
+    "devq-admin"
   ],
   "scripts": {
-    "dev:web": "pnpm --filter web dev",
-    "dev:admin": "pnpm --filter admin dev",
-    "build:web": "pnpm --filter web build",
-    "build:admin": "pnpm --filter admin build",
+    "dev:web": "pnpm --filter devq-web dev",
+    "dev:admin": "pnpm --filter devq-admin dev",
+    "build:web": "pnpm --filter devq-web build",
+    "build:admin": "pnpm --filter devq-admin build",
     "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
     "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md}\"",
-    "format:web": "prettier --write \"web/**/*.{ts,tsx,js,jsx}\"",
-    "format:admin": "prettier --write \"admin/**/*.{ts,tsx,js,jsx}\""
+    "format:web": "prettier --write \"devq-web/**/*.{ts,tsx,js,jsx}\"",
+    "format:admin": "prettier --write \"devq-admin/**/*.{ts,tsx,js,jsx}\""
   },
   "keywords": [],
   "author": "",
